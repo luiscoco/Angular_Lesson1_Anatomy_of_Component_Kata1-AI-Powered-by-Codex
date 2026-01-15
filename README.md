@@ -4,7 +4,7 @@ This project was generated using [Angular CLI](https://github.com/angular/angula
 
 ## Kata 1 Prompt
 
-'''txt
+```
 Kata 1 — The Irreducible Component
 Task:
 Create three separate Angular artifacts:
@@ -19,7 +19,7 @@ Deliverable:
 •	Two broken attempts (commented)
 Reflection Trigger:
 Why does Angular refuse to treat “just HTML” or “just a class” as a component?
-'''
+```
 
 ## Development server
 
