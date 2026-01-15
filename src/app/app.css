@@ -1,0 +1,12 @@
+main.kata {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  padding: 2rem;
+  display: grid;
+  gap: 1rem;
+}
+
+.kata-full {
+  border: 1px solid #ccc;
+  padding: 1rem;
+  border-radius: 6px;
+}
